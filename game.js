@@ -40,6 +40,7 @@
     { x: 1120, y: 174, size: 0.62, speed: 0.2 },
   ];
 
+  // Shared math and drawing helpers.
   const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
   const random = (min, max) => min + Math.random() * (max - min);
 
@@ -127,6 +128,7 @@
     }
   }
 
+  // Scrolling world objects: rooftops, collectibles, and landing particles.
   class Building {
     constructor(x, width, height, color, index) {
       this.x = x;
@@ -304,6 +306,7 @@
     }
   }
 
+  // Animated characters handle their own movement state and cartoon drawing.
   class Player {
     constructor(game) {
       this.game = game;
@@ -563,6 +566,7 @@
     }
   }
 
+  // Main game controller: input, procedural generation, scoring, lives, and rendering.
   class Game {
     constructor() {
       this.canvas = document.getElementById("gameCanvas");
